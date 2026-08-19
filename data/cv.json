@@ -1,0 +1,75 @@
+{
+  "profile": {
+    "name": "Samay Das",
+    "role": "Java Full-Stack Developer — Spring Boot · Angular · AWS",
+    "status": "actively maintained · v4.2.0",
+    "location": "Kolkata, IN",
+    "summary": "4+ years designing, building, and running BFSI applications across the full SDLC. Comfortable owning production issues end to end, reviewing code for quality, and working independently with minimal oversight. Currently shipping BFSI solutions at Cognizant.",
+    "email": "samaydas97@gmail.com",
+    "phone": "+91 98300 18236",
+    "github": "https://github.com/samaydas12",
+    "linkedin": "https://www.linkedin.com/"
+  },
+  "skills": [
+    { "label": "languages", "items": ["Java","TypeScript / JavaScript","SQL (PostgreSQL)","Python","C","MATLAB","HTML / CSS","TimescaleDB"] },
+    { "label": "frameworks", "items": ["Spring","Spring Boot","Angular","JUnit","Mockito"] },
+    { "label": "cloud & messaging", "items": ["AWS (EC2)","Apache Kafka","Apache Flink"] },
+    { "label": "tooling", "items": ["Git / GitHub","SVN","SonarQube","GitLab","IntelliJ","Eclipse","VS Code","GitHub Copilot"] }
+  ],
+  "experience": [
+    {
+      "version": "v4.0.0", "role": "Senior Software Engineer", "org": "Cognizant · BFSI Domain", "dates": "Apr 2026 — Present",
+      "bullets": [
+        "Designing, developing, and maintaining BFSI applications across all phases of the SDLC using Angular, Spring Boot, and AWS — working independently with minimal oversight.",
+        "Coordinating with engineering and QA teams to troubleshoot production issues and align on process in a compliance-driven environment."
+      ],
+      "diffs": []
+    },
+    {
+      "version": "v3.0.0", "role": "Product Engineer", "org": "Tata Consultancy Services", "dates": "Aug 2022 — Mar 2026",
+      "bullets": [
+        "Migrated core services from synchronous to asynchronous architecture using message queues; integrated Kafka for scalable async messaging.",
+        "Identified and resolved production and non-production issues across the SDLC.",
+        "Architected microservices on AWS (EC2), improving scalability and fault tolerance.",
+        "Enforced code quality through regular reviews; mentored junior developers on Java, Spring Boot, and system design.",
+        "Built a real-time alert system with Apache Flink and AI-based recommendations; integrated Ansible to cut manual provisioning.",
+        "Recognised with \"Star of the Month\" and \"Best Team\" awards."
+      ],
+      "diffs": ["▲ 27% throughput","▼ 15% downtime","▲ 30% uptime","▲ 50% alert responsiveness","▼ 40% manual provisioning"]
+    },
+    {
+      "version": "v2.0.0", "role": "Systems Engineer", "org": "Tata Consultancy Services", "dates": "Oct 2021 — Aug 2022",
+      "bullets": [
+        "Performed SAST/DAST security testing and code reviews ahead of releases.",
+        "Refactored code paths to cut latency; authored end-to-end technical documentation (specs, user guides) supporting new feature rollouts."
+      ],
+      "diffs": ["▼ 25% security incidents","▼ 30% latency"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bank Loan Management System", "live": true,
+      "description": "Spring Boot REST API + Angular UI for customer onboarding, loan applications, EMI calculation, and a full approval workflow. Dockerised and deployed independently.",
+      "links": [
+        { "label": "source →", "url": "https://github.com/samaydas12/bank-loan-management-system" },
+        { "label": "live UI →", "url": "https://khata-loan-ledger-ui.onrender.com" },
+        { "label": "live API →", "url": "https://bank-loan-management-system-a7ja.onrender.com/api/customers" }
+      ]
+    },
+    {
+      "name": "Real-Time Stock Performance Monitoring System", "live": false,
+      "description": "Java & Spring based monitoring system layered with technical-analysis indicators (PineScript) to support data-driven trading decisions.",
+      "links": []
+    },
+    {
+      "name": "Hybrid FSO/RF System Performance Investigation", "live": false,
+      "description": "MATLAB simulation of hybrid free-space-optical / RF communication links using QPSK and 16-PSK modulation, analysing reliability and accuracy gains.",
+      "links": []
+    }
+  ],
+  "education": [
+    { "kind": "Certification", "title": "Claude Certified Architect — Foundations", "detail": "Anthropic Academy" },
+    { "kind": "Education", "title": "M.Sc. Electronics Science", "detail": "Jadavpur University, Kolkata · 76% · Aug 2019 – Aug 2021" },
+    { "kind": "Education", "title": "B.Sc. Physics", "detail": "Calcutta University, Kolkata · 70.38% · Jul 2016 – Jul 2019" }
+  ]
+}
