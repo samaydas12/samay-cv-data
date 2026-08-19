@@ -67,6 +67,10 @@
       "links": []
     }
   ],
+  "achievements": [
+    { "icon": "🏆", "title": "Star of the Month", "detail": "Recognised at Tata Consultancy Services for outstanding individual contribution." },
+    { "icon": "🤝", "title": "Best Team Award", "detail": "Team recognition at Tata Consultancy Services for consistent delivery." }
+  ],
   "education": [
     { "kind": "Certification", "title": "Claude Certified Architect — Foundations", "detail": "Anthropic Academy" },
     { "kind": "Education", "title": "M.Sc. Electronics Science", "detail": "Jadavpur University, Kolkata · 76% · Aug 2019 – Aug 2021" },
